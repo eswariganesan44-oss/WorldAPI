@@ -1,0 +1,105 @@
+
+# -------------------------------------------------------
+# .NET / ASP.NET Core
+# -------------------------------------------------------
+
+# Build outputs
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Ll]og/
+[Ll]ogs/
+
+# NuGet packages
+*.nupkg
+*.snupkg
+**/packages/
+!**/packages/build/
+nuget.exe
+.nuget/
+
+# MSBuild binaries and logs
+msbuild.binlog
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# Visual Studio
+.vs/
+*.vcxproj.filters
+*.vcxproj.user
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/
+
+# Publish output
+publish/
+**/app.publish/
+**/publish/
+
+# ASP.NET Core
+appsettings*.Development.json
+appsettings.Local.json
+
+# Secrets
+secrets.json
+*.pfx
+*.p12
+
+# Entity Framework migrations (keep tracked; comment if you prefer)
+# **/Migrations/
+
+# Roslyn analyzers
+*.AnalyzerRedirectReport
+
+# dotnet test results
+TestResults/
+coverage*/
+*.coverage
+*.coveragexml
+*.trx
+
+# -------------------------------------------------------
+# OS-generated
+# -------------------------------------------------------
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# -------------------------------------------------------
+# Misc
+# -------------------------------------------------------
+
+# Node (if any front-end tooling is added)
+node_modules/
+npm-debug.log*
+yarn-error.log
+
+# Docker
+docker-compose.override.yml
